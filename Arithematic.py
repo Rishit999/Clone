@@ -1,4 +1,4 @@
-a = 10
-b = 10
-sum = a + b
-print(f"The sum of a and b is: {sum}")
+name = input("Enter Your Name:")
+usn = input("\nEnter the USN:")
+course = input("\nEnter Your Course:")
+print(f"Details of {name} are:\n USN: {usn}\n Course {course}")
